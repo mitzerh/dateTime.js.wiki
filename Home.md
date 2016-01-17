@@ -32,6 +32,8 @@ Example:
 
 `%Y` - Year in full format
 
+`%Y:r` - Year in Roman numeral format
+
 `%y` - Year in short format
 
 **Time**
