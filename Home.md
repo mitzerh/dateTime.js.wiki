@@ -1,6 +1,6 @@
 # DateTime Script
 
-Convert javascript `Date` object to string based on a custom format
+Customize output for a javascript `Date` object
 
 ## Installation
 
@@ -12,14 +12,15 @@ npm install datetime-js
 
 ```js
 var DateTime = require('datetime-js')
+var dateObj = new Date()
 
-DateTime((new Date()), 'The date is %m-%d-%Y');
+DateTime(dateObj, 'The date is %m-%d-%Y');
 //-> The date is 02-14-2014
 
-DateTime((new Date()), 'Time Now: %h:%i %AMPM');
+DateTime(dateObj, 'Time Now: %h:%i %AMPM');
 //-> Time Now: 04:45 PM
 
-DateTime((new Date()), 'Today is the %d:o day of %M');
+DateTime(dateObj, 'Today is the %d:o day of %M');
 //-> Today is the 25th day of August
 ```
 
