@@ -1,6 +1,6 @@
 # DateTime Script
 
-Convert javascript `date` object to string based on a custom format
+Convert javascript `Date` object to string based on a custom format
 
 ## Installation
 
